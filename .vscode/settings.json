@@ -1,0 +1,9 @@
+{
+  "devinCliChat.modelosDisponiveis": [
+    "auto",
+    "claude-sonnet-4",
+    "claude-opus-4.6",
+    "opus",
+    "codex"
+  ]
+}
